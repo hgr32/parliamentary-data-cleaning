@@ -1,0 +1,12 @@
+# Local inputs and outputs
+/data/raw/
+/data/derived/
+*.dta
+*.rds
+*.RData
+
+# RStudio session files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
